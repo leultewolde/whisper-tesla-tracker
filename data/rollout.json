@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-15T05:20:02-05:00",
-  "updatedAtLabel": "Dec 15, 2026 · 5:20 AM ET",
+  "updatedAt": "2026-12-15T09:20:02-05:00",
+  "updatedAtLabel": "Dec 15, 2026 · 9:20 AM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi retrieved Dec 15 05:20 ET: standard Holiday 1311 cars (10.7% of tracker sample), 1252 waiting; combined 12 waiting, successor 10 waiting, V15.0.3 30 waiting. Current installed stock for V15 branches unavailable. Teslascope Dec 15 dated listing shows standard 5.2%, both combined branches below 1% of its separate sample; successor detail page unavailable. No vehicle access.",
+  "evidenceNote": "TeslaFi observed Dec 15: standard Holiday 1550 cars (12.6% of monitored sample), 1039 waiting; V15.1.1 10 waiting, V15.1.2 6 waiting, V15.0.3 30 waiting. Teslascope separate sample: Holiday 6.4%, V15.1 branches each below 1%. Tesla Oracle Dec 15 reports wide standard rollout for HW3 and non-FSD HW4; not broad V15. No direct vehicle access.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 1311,
-      "pending": 1252,
-      "phase": "Expanding",
+      "installed": 1550,
+      "pending": 1039,
+      "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 15: 1311 cars (10.7% of sample), 1252 waiting; 669 Dec 14 and 354 Dec 15 installation events at retrieval."
+      "details": "TeslaFi Dec 15: 1550 cars (12.6% of sample), 1039 waiting; 593 Dec 15 installation events. Tesla Oracle reports wide standard rollout for HW3 and non-FSD HW4."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 12,
+      "pending": 10,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15: 12 waiting; 24 Dec 14 installation events; installed stock unavailable."
+      "details": "TeslaFi Dec 15: 10 waiting, 2 installation events today; Teslascope below 1%."
     },
     {
       "id": "fsd",
@@ -60,7 +60,7 @@
       "pending": 30,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 15: 30 waiting; 2 Dec 15 installation events. A US AI4 Model Y upgraded from 2026.38.5.13 to 2026.38.6.13 at 03:41 AM tracker time; not a matching Model 3 or combined build."
+      "details": "TeslaFi Dec 15: 30 waiting, 2 installation events today; previously observed direct V14 path on Model Y only."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 10,
+      "pending": 6,
       "phase": "Early access installs observed",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15: 10 waiting; 2 installation events each Dec 14 and Dec 15. Teslascope Dec 15 listing below 1% of its sample; detail page unavailable."
+      "details": "TeslaFi Dec 15: 6 waiting, 6 installation events today; Teslascope below 1%; Not a Tesla App labels early access."
     }
   ],
   "snapshots": [
@@ -226,15 +226,38 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Daily installation events Dec 15: Holiday 354, successor 2, V15.0.3 2. Teslascope separate sample: Holiday 5.2%, combined and successor each below 1% (https://teslascope.com/software/)."
+    },
+    {
+      "at": "2026-12-15T09:20:02-05:00",
+      "label": "Dec 15 · 9:20 AM",
+      "holiday": {
+        "installed": 1550,
+        "pending": 1039
+      },
+      "combined": {
+        "installed": null,
+        "pending": 10
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 30
+      },
+      "successor": {
+        "installed": null,
+        "pending": 6
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Dec 15 installation events: Holiday 593, V15.1.1 2, V15.1.2 6, V15.0.3 2. Teslascope separate sample Holiday 6.4%, V15.1 branches below 1%."
     }
   ],
   "outlook": {
     "window": "December 17–23",
     "confidence": "Low–moderate",
-    "reason": "Standard Holiday rollout is expanding, but combined V15.1 branches remain limited. A direct V14.3.13 to V15.0.3 path is observed on US AI4 Model Y, not matching Model 3 or combined firmware. No individual OTA data; scenario estimate unchanged.",
+    "reason": "Standard Holiday wide rollout reported for HW3 and non-FSD HW4; V15.1 branches remain below 1% in Teslascope sample. No newly verified matching direct upgrade or individual OTA offer; scenario unchanged.",
     "confirmedEligibility": "Matching AI4 Model 3 LR RWD install reported",
     "individualAvailability": "Unknown; no vehicle connection",
-    "lastAssessedAt": "2026-12-15T05:20:02-05:00"
+    "lastAssessedAt": "2026-12-15T09:20:02-05:00"
   },
   "milestones": [
     {
@@ -274,6 +297,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T09:20:02-05:00",
+      "kind": "growth",
+      "title": "Wide standard Holiday rollout reported",
+      "detail": "Tesla Oracle Dec 15 reports global waves for HW3 and non-FSD HW4. TeslaFi sample reaches 1550 cars, up from 1311; 1039 waiting. Combined V15 branches remain limited.",
+      "release": "holiday",
+      "sourceName": "Tesla Oracle",
+      "sourceUrl": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/"
+    },
     {
       "at": "2026-12-15T05:20:02-05:00",
       "kind": "growth",
