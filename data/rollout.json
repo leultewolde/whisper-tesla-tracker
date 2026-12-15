@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-15T01:20:02-05:00",
-  "updatedAtLabel": "Dec 15, 2026 · 1:20 AM ET",
+  "updatedAt": "2026-12-15T05:20:02-05:00",
+  "updatedAtLabel": "Dec 15, 2026 · 5:20 AM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi retrieved Dec 15: 987 cars / 1536 waiting on standard Holiday build; 12 waiting on combined V15.1.1, 32 on V15.0.3. Daily events are not installed stock. Teslascope V15.1.2 remains 7 vehicles, all from V15.1.1. Samples only.",
+  "evidenceNote": "TeslaFi retrieved Dec 15 05:20 ET: standard Holiday 1311 cars (10.7% of tracker sample), 1252 waiting; combined 12 waiting, successor 10 waiting, V15.0.3 30 waiting. Current installed stock for V15 branches unavailable. Teslascope Dec 15 dated listing shows standard 5.2%, both combined branches below 1% of its separate sample; successor detail page unavailable. No vehicle access.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 987,
-      "pending": 1536,
+      "installed": 1311,
+      "pending": 1252,
       "phase": "Expanding",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 15 sample: 987 cars, 1536 waiting; 668 installation events Dec 14, 31 Dec 15 at retrieval."
+      "details": "TeslaFi Dec 15: 1311 cars (10.7% of sample), 1252 waiting; 669 Dec 14 and 354 Dec 15 installation events at retrieval."
     },
     {
       "id": "combined",
@@ -49,7 +49,7 @@
       "pending": 12,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi: 24 installation events Dec 14, 12 waiting at Dec 15 retrieval; installed stock unavailable."
+      "details": "TeslaFi Dec 15: 12 waiting; 24 Dec 14 installation events; installed stock unavailable."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 32,
+      "pending": 30,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi: 32 waiting; installed stock unavailable."
+      "details": "TeslaFi Dec 15: 30 waiting; 2 Dec 15 installation events. A US AI4 Model Y upgraded from 2026.38.5.13 to 2026.38.6.13 at 03:41 AM tracker time; not a matching Model 3 or combined build."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": null,
+      "pending": 10,
       "phase": "Early access installs observed",
       "phaseColor": "amber",
-      "details": "Dec 14: Teslascope records 7 vehicles, including 2 AI4 Model 3s, all previously on 2026.44.25.6; TeslaFi records 2 installation events today. Not a Tesla App labels early access and dates release Dec 15. Counts are different samples; exact trim and direct V14 path unverified."
+      "details": "TeslaFi Dec 15: 10 waiting; 2 installation events each Dec 14 and Dec 15. Teslascope Dec 15 listing below 1% of its sample; detail page unavailable."
     }
   ],
   "snapshots": [
@@ -203,15 +203,38 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Dec 14 daily events: combined 24, successor 2. Teslascope successor sample unchanged at 7; https://teslascope.com/software/2026.44.25.7"
+    },
+    {
+      "at": "2026-12-15T05:20:02-05:00",
+      "label": "Dec 15 · 5:20 AM",
+      "holiday": {
+        "installed": 1311,
+        "pending": 1252
+      },
+      "combined": {
+        "installed": null,
+        "pending": 12
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 30
+      },
+      "successor": {
+        "installed": null,
+        "pending": 10
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Daily installation events Dec 15: Holiday 354, successor 2, V15.0.3 2. Teslascope separate sample: Holiday 5.2%, combined and successor each below 1% (https://teslascope.com/software/)."
     }
   ],
   "outlook": {
     "window": "December 17–23",
     "confidence": "Low–moderate",
-    "reason": "Scenario estimate unchanged. V15.1.2 now has early tracked installs, all from V15.1.1 in Teslascope's sample. No confirmed direct V14.3.13 path or broad combined rollout.",
+    "reason": "Standard Holiday rollout is expanding, but combined V15.1 branches remain limited. A direct V14.3.13 to V15.0.3 path is observed on US AI4 Model Y, not matching Model 3 or combined firmware. No individual OTA data; scenario estimate unchanged.",
     "confirmedEligibility": "Matching AI4 Model 3 LR RWD install reported",
     "individualAvailability": "Unknown; no vehicle connection",
-    "lastAssessedAt": "2026-12-14T21:20:00-05:00"
+    "lastAssessedAt": "2026-12-15T05:20:02-05:00"
   },
   "milestones": [
     {
@@ -251,6 +274,24 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T05:20:02-05:00",
+      "kind": "growth",
+      "title": "Holiday Update passes 1,300 tracked cars",
+      "detail": "TeslaFi standard Holiday sample grew from 987 to 1311 cars (+32.8%), with 1252 waiting. Combined V15.1.1 has 12 waiting and V15.1.2 has 10 waiting; Teslascope lists both below 1% of its separate sample.",
+      "release": "holiday",
+      "sourceName": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php"
+    },
+    {
+      "at": "2026-12-15T05:20:02-05:00",
+      "kind": "signal",
+      "title": "Direct V14.3.13 to V15.0.3 observed on Model Y",
+      "detail": "TeslaFi Dec 15 03:41 AM tracker time records US AI4 Model Y Long Range in Arizona moving from 2026.38.5.13 to 2026.38.6.13. This is not a matching Model 3 or a combined Holiday/V15.1 build.",
+      "release": "fsd",
+      "sourceName": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php"
+    },
     {
       "at": "2026-12-15T01:20:02-05:00",
       "kind": "growth",
