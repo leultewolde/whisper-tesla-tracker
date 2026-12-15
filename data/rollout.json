@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-15T13:20:02-05:00",
-  "updatedAtLabel": "Dec 15, 2026 · 1:20 PM ET",
+  "updatedAt": "2026-12-15T17:20:03-05:00",
+  "updatedAtLabel": "Dec 15, 2026 · 5:20 PM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi public tracker checked Dec 15 at 1:20 PM ET. Counts are monitored samples, not fleet totals; V15 installed totals unavailable. No direct vehicle connection. Supporting sources: https://www.notateslaapp.com/Software-Updates/ and https://www.electrafi.com/firmware and https://evxl.co/2026/12/15/tesla-fsd-v15-1-2-holiday-update-ai4-hw3-wide-release/.",
+  "evidenceNote": "TeslaFi and Teslascope retrieved Dec 15; samples are separate, not fleet totals. Missing TeslaFi installed totals remain null. No direct vehicle access.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 1662,
-      "pending": 938,
+      "installed": 1811,
+      "pending": 893,
       "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 15: 1662 cars (13.5% of sample), 938 waiting; 705 Dec 15 installation events. Standard rollout continues."
+      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: 1811 installed (14.7% of sample), 893 waiting, 855 Dec 15 installation events."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 9,
+      "pending": 7,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15: 9 waiting, 3 installation events today; Not a Tesla App reports 0.2% of its TeslaFi-derived sample."
+      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 7 waiting, 5 Dec 15 installation events."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 30,
+      "pending": 27,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 15: 30 waiting, 2 installation events today; installed total unavailable."
+      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 27 waiting, 4 Dec 15 installation events."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 4,
+      "pending": 3,
       "phase": "Early access installs observed",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15: 4 waiting, 8 installation events today. Not a Tesla App reports 0.1% of its TeslaFi-derived sample; EVXL Dec 15 reports seven Teslascope cars previously on V15.1.1. ElectraFi records a US AI4 Model Y upgrade from V15.0.3 to V15.1.2 on Dec 15."
+      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 3 waiting, 9 Dec 15 installation events. Separately, Teslascope reports 9 installs and 50 pending, including 34% of pending vehicles on 2026.38.5.13; no completed direct upgrade from that version in its sample."
     }
   ],
   "snapshots": [
@@ -272,6 +272,29 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Dec 15 installation events: Holiday 705, V15.1.1 3, V15.1.2 8, V15.0.3 2. Not a Tesla App reports 0.2% and 0.1% for V15.1.1 and V15.1.2 respectively (separate retrieval time, TeslaFi-derived). ElectraFi records Model Y AI4 V15.0.3 to V15.1.2, not a direct V14 path."
+    },
+    {
+      "at": "2026-12-15T17:20:03-05:00",
+      "label": "Dec 15 · 5:20 PM",
+      "holiday": {
+        "installed": 1811,
+        "pending": 893
+      },
+      "combined": {
+        "installed": null,
+        "pending": 7
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 27
+      },
+      "successor": {
+        "installed": null,
+        "pending": 3
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Separate Teslascope sample: V15.1.2 has 9 installs (2 Model 3, 5 Model Y, 2 Cybertruck), 50 pending; 34% of pending vehicles are on 2026.38.5.13. Pending model and previous-version breakdowns are not cross-tabulated. https://teslascope.com/software/2026.44.25.7"
     }
   ],
   "outlook": {
@@ -320,6 +343,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T17:20:03-05:00",
+      "kind": "signal",
+      "title": "V15.1.2 pending wave includes Whisper's current firmware",
+      "detail": "Teslascope shows 50 pending vehicles, 34% on 2026.38.5.13 (17 vehicles); 28% are AI4 Model 3s, but the categories are not cross-tabulated. Nine completed installs originated from V15.1.1 or V15.0.3, not V14. No matching trim or individual OTA confirmed.",
+      "release": "successor",
+      "sourceName": "Teslascope",
+      "sourceUrl": "https://teslascope.com/software/2026.44.25.7"
+    },
     {
       "at": "2026-12-15T09:20:02-05:00",
       "kind": "growth",
