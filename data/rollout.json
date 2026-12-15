@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-14T21:20:00-05:00",
-  "updatedAtLabel": "Dec 14, 2026 · 9:20 PM ET",
+  "updatedAt": "2026-12-15T01:20:02-05:00",
+  "updatedAtLabel": "Dec 15, 2026 · 1:20 AM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi observed 758 Holiday cars / 408 waiting; combined V15.1.1 15 daily installation events / 21 waiting; V15.1.2 2 daily installation events. Teslascope separately records 7 V15.1.2 vehicles. Daily events are not current installed stock; samples are not fleet totals.",
+  "evidenceNote": "TeslaFi retrieved Dec 15: 987 cars / 1536 waiting on standard Holiday build; 12 waiting on combined V15.1.1, 32 on V15.0.3. Daily events are not installed stock. Teslascope V15.1.2 remains 7 vehicles, all from V15.1.1. Samples only.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 758,
-      "pending": 408,
+      "installed": 987,
+      "pending": 1536,
       "phase": "Expanding",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi current sample, Dec 14 9:20 PM ET: 758 cars, 408 waiting."
+      "details": "TeslaFi Dec 15 sample: 987 cars, 1536 waiting; 668 installation events Dec 14, 31 Dec 15 at retrieval."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 21,
+      "pending": 12,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi shows 15 installation events on Dec 14 and 21 waiting; current installed stock not explicitly displayed. Matching Model 3 report remains third-party evidence."
+      "details": "TeslaFi: 24 installation events Dec 14, 12 waiting at Dec 15 retrieval; installed stock unavailable."
     },
     {
       "id": "fsd",
@@ -60,7 +60,7 @@
       "pending": 32,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi shows 32 waiting; current installed stock not explicitly displayed."
+      "details": "TeslaFi: 32 waiting; installed stock unavailable."
     },
     {
       "id": "successor",
@@ -180,6 +180,29 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Daily install events: V15.1.1 15, V15.1.2 2. Teslascope separate sample: 7 V15.1.2 vehicles, all from V15.1.1; https://teslascope.com/software/2026.44.25.7"
+    },
+    {
+      "at": "2026-12-15T01:20:02-05:00",
+      "label": "Dec 15 · 1:20 AM",
+      "holiday": {
+        "installed": 987,
+        "pending": 1536
+      },
+      "combined": {
+        "installed": null,
+        "pending": 12
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 32
+      },
+      "successor": {
+        "installed": null,
+        "pending": null
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Dec 14 daily events: combined 24, successor 2. Teslascope successor sample unchanged at 7; https://teslascope.com/software/2026.44.25.7"
     }
   ],
   "outlook": {
@@ -228,6 +251,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T01:20:02-05:00",
+      "kind": "growth",
+      "title": "Standard Holiday Update pending queue expands sharply",
+      "detail": "TeslaFi sample rises from 758 cars / 408 waiting to 987 cars / 1536 waiting. Standard Holiday build is separate from V15; combined V15.1.1 shows 12 waiting and 24 Dec 14 installation events.",
+      "release": "holiday",
+      "sourceName": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php"
+    },
     {
       "at": "2026-12-14T21:20:00-05:00",
       "kind": "release",
