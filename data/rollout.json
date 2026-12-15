@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-14T20:30:00-05:00",
-  "updatedAtLabel": "Dec 14, 2026 · 8:30 PM ET",
+  "updatedAt": "2026-12-14T21:20:00-05:00",
+  "updatedAtLabel": "Dec 14, 2026 · 9:20 PM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "Ad-hoc public-source check Dec 14, 2026 at 8:30 PM ET. TeslaFi: standard holiday 746 installed / 416 pending and combined V15.1.1 14 installed / 22 pending, in its monitored sample. V15.1.2 build is listed by Teslascope, but customer installs not verified. Counts are not fleet totals. No direct vehicle connection.",
+  "evidenceNote": "TeslaFi observed 758 Holiday cars / 408 waiting; combined V15.1.1 15 daily installation events / 21 waiting; V15.1.2 2 daily installation events. Teslascope separately records 7 V15.1.2 vehicles. Daily events are not current installed stock; samples are not fleet totals.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,34 +33,34 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 746,
-      "pending": 416,
+      "installed": 758,
+      "pending": 408,
       "phase": "Expanding",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi monitored sample as checked Dec 14 at 8:30 PM ET; standard Holiday Update does not include FSD V15."
+      "details": "TeslaFi current sample, Dec 14 9:20 PM ET: 758 cars, 408 waiting."
     },
     {
       "id": "combined",
       "name": "Holiday + FSD V15.1.1",
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
-      "installed": 14,
-      "pending": 22,
+      "installed": null,
+      "pending": 21,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi shows 14 tracked installations and 22 waiting. A US 2025 Model 3 Long Range RWD AI4 install is reported by TeslaNorth citing Teslascope; no direct 14.3.13-to-V15 upgrade confirmed."
+      "details": "TeslaFi shows 15 installation events on Dec 14 and 21 waiting; current installed stock not explicitly displayed. Matching Model 3 report remains third-party evidence."
     },
     {
       "id": "fsd",
       "name": "FSD V15.0.3",
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
-      "installed": 1003,
-      "pending": 33,
+      "installed": null,
+      "pending": 32,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "Last previously reported sample counts (Dec 14 5:20 PM ET); not refreshed in this check because TeslaFi's rolling history cannot be compared directly to the older aggregate."
+      "details": "TeslaFi shows 32 waiting; current installed stock not explicitly displayed."
     },
     {
       "id": "successor",
@@ -69,9 +69,9 @@
       "fsd": "V15.1.2",
       "installed": null,
       "pending": null,
-      "phase": "Detected / unverified rollout",
-      "phaseColor": "slate",
-      "details": "Teslascope lists the build, first detected Dec 14. Not a Tesla App lists release notes dated Dec 15. No verified customer installs or broad rollout as of this check."
+      "phase": "Early access installs observed",
+      "phaseColor": "amber",
+      "details": "Dec 14: Teslascope records 7 vehicles, including 2 AI4 Model 3s, all previously on 2026.44.25.6; TeslaFi records 2 installation events today. Not a Tesla App labels early access and dates release Dec 15. Counts are different samples; exact trim and direct V14 path unverified."
     }
   ],
   "snapshots": [
@@ -157,15 +157,38 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Firmware 2026.44.25.7 listed by Teslascope but no measured install sample. FSD V15.0.3 total not independently refreshed; pending 33 shown by TeslaFi."
+    },
+    {
+      "at": "2026-12-14T21:20:00-05:00",
+      "label": "Dec 14 · 9:20 PM",
+      "holiday": {
+        "installed": 758,
+        "pending": 408
+      },
+      "combined": {
+        "installed": null,
+        "pending": 21
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 32
+      },
+      "successor": {
+        "installed": null,
+        "pending": null
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Daily install events: V15.1.1 15, V15.1.2 2. Teslascope separate sample: 7 V15.1.2 vehicles, all from V15.1.1; https://teslascope.com/software/2026.44.25.7"
     }
   ],
   "outlook": {
     "window": "December 17–23",
     "confidence": "Low–moderate",
-    "reason": "Scenario estimate only. Holiday and combined V15.1.1 installations are increasing, and a matching 2025 US Model 3 LR RWD AI4 installation is reported. V15.1.2 is listed but not confirmed in customer deployment. No direct vehicle availability data or calibrated probability.",
+    "reason": "Scenario estimate unchanged. V15.1.2 now has early tracked installs, all from V15.1.1 in Teslascope's sample. No confirmed direct V14.3.13 path or broad combined rollout.",
     "confirmedEligibility": "Matching AI4 Model 3 LR RWD install reported",
     "individualAvailability": "Unknown; no vehicle connection",
-    "lastAssessedAt": "2026-12-14T20:30:00-05:00"
+    "lastAssessedAt": "2026-12-14T21:20:00-05:00"
   },
   "milestones": [
     {
@@ -205,6 +228,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-14T21:20:00-05:00",
+      "kind": "release",
+      "title": "V15.1.2 early-access installations now observed",
+      "detail": "Teslascope lists 7 vehicles (2 AI4 Model 3, 3 Model Y, 2 Cybertruck), all upgrading from V15.1.1. TeslaFi separately records 2 installation events Dec 14. Not a Tesla App labels early access; no direct V14 upgrade or exact Model 3 trim confirmed.",
+      "release": "successor",
+      "sourceName": "Teslascope",
+      "sourceUrl": "https://teslascope.com/software/2026.44.25.7"
+    },
     {
       "at": "2026-12-14T20:30:00-05:00",
       "kind": "release",
