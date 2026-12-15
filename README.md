@@ -41,6 +41,13 @@ For edits via the ChatGPT GitHub connector, fetch the latest `data/rollout.json`
 
 No build system or secret keys needed. The site uses static HTML/CSS/JavaScript and loads Chart.js from a CDN (the chart table remains visible if charts cannot load).
 
+
+### Briefing layout and imagery
+
+The top section is an editorial **rollout news carousel** populated from `events[]`, next to a prominent **estimated delivery window** from `outlook`. The ETA is explicitly scenario-based, not individual vehicle availability. Keep events time-stamped and evidence-based; no synthetic breaking-news headlines.
+
+The Stealth Grey vehicle render is stored at `assets/whisper-hd.webp` (cropped high-resolution official Tesla compositor output). A manually runnable GitHub Action at `.github/workflows/vehicle-render.yml` can refresh this one-time asset, while the previous illustration remains a fallback. The configurator render is illustrative, not a direct feed from Whisper's camera or Tesla account. The palette is graphite, steel gray, and muted teal.
+
 ## Important
 
 This project is independent and unaffiliated with Tesla, Inc. Source links and rollout counts are informational and cannot predict availability for a particular car.
