@@ -23,11 +23,18 @@ jobs:
           python - <<'PY'
           from PIL import Image
           im=Image.open('/tmp/tesla-original')
-          print('Received original:',im.size, im.format)
+          print('Received original:', im.size, im.format, im.mode)
           if im.width < 900 or im.height < 400:
               raise SystemExit('Tesla returned a render too small for HD use')
-          im.convert('RGB').save('assets/whisper-hd.webp','WEBP',quality=90,method=6)
-          print('Saved high quality WebP')
+          rgba=im.convert('RGBA')
+          bounds=rgba.getchannel('A').getbbox()
+          print('Visible car bounds:', bounds)
+          if bounds:
+              left,top,right,bottom=bounds
+              pad=35
+              rgba=rgba.crop((max(0,left-pad),max(0,top-pad),min(im.width,right+pad),min(im.height,bottom+pad)))
+          rgba.save('assets/whisper-hd.webp','WEBP',quality=90,method=6)
+          print('Saved cropped high quality transparent WebP:', rgba.size)
           PY
       - name: Commit render
         run: |
