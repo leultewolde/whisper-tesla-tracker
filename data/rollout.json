@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-15T17:20:03-05:00",
-  "updatedAtLabel": "Dec 15, 2026 · 5:20 PM ET",
+  "updatedAt": "2026-12-15T21:20:01-05:00",
+  "updatedAtLabel": "Dec 15, 2026 · 9:20 PM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi and Teslascope retrieved Dec 15; samples are separate, not fleet totals. Missing TeslaFi installed totals remain null. No direct vehicle access.",
+  "evidenceNote": "TeslaFi and Teslascope retrieved Dec 15 evening ET. Separate samples; Teslascope daily buckets include Dec 16 (source date boundary), not treated as future local observations. No vehicle access.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 1811,
-      "pending": 893,
+      "installed": 1915,
+      "pending": 811,
       "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: 1811 installed (14.7% of sample), 893 waiting, 855 Dec 15 installation events."
+      "details": "TeslaFi Dec 15 9:20 PM ET retrieval: 1915 installed, 811 waiting, 959 Dec 15 installation events."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 7,
+      "pending": 6,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 7 waiting, 5 Dec 15 installation events."
+      "details": "TeslaFi Dec 15 9:20 PM ET retrieval: current installed total unavailable, 6 waiting, 5 Dec 15 installation events."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 27,
+      "pending": 20,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 27 waiting, 4 Dec 15 installation events."
+      "details": "TeslaFi Dec 15 9:20 PM ET retrieval: current installed total unavailable, 20 waiting, 5 Dec 15 installation events."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 3,
-      "phase": "Early access installs observed",
+      "pending": 234,
+      "phase": "Accelerating limited rollout",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 15 5:20 PM ET retrieval: current installed total unavailable, 3 waiting, 9 Dec 15 installation events. Separately, Teslascope reports 9 installs and 50 pending, including 34% of pending vehicles on 2026.38.5.13; no completed direct upgrade from that version in its sample."
+      "details": "TeslaFi Dec 15 9:20 PM ET retrieval: current installed total unavailable, 234 waiting, 53 Dec 15 installation events. Separate Teslascope sample: 48 installs, 124 pending, 17 completed from 2026.38.5.13; 16 Model 3 installs overall. Tracker history lists US 2024 Model 3 LR RWD HW4 direct upgrade; exact 2025 trim not verified."
     }
   ],
   "snapshots": [
@@ -295,15 +295,38 @@
       "source": "TeslaFi",
       "sourceUrl": "https://beta.teslafi.com/firmware.php",
       "notes": "Separate Teslascope sample: V15.1.2 has 9 installs (2 Model 3, 5 Model Y, 2 Cybertruck), 50 pending; 34% of pending vehicles are on 2026.38.5.13. Pending model and previous-version breakdowns are not cross-tabulated. https://teslascope.com/software/2026.44.25.7"
+    },
+    {
+      "at": "2026-12-15T21:20:01-05:00",
+      "label": "Dec 15 · 9:20 PM",
+      "holiday": {
+        "installed": 1915,
+        "pending": 811
+      },
+      "combined": {
+        "installed": null,
+        "pending": 6
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 20
+      },
+      "successor": {
+        "installed": null,
+        "pending": 234
+      },
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "Teslascope separately shows 48 installs, 124 pending, 17 direct from 2026.38.5.13; history lists US 2024 Model 3 RWD LR HW4 direct to 2026.44.25.7 on Dec 15 at 16:05 (tracker time). https://teslascope.com/software/history"
     }
   ],
   "outlook": {
     "window": "December 17–23",
     "confidence": "Low–moderate",
-    "reason": "Standard Holiday wide rollout reported for HW3 and non-FSD HW4; V15.1 branches remain below 1% in Teslascope sample. No newly verified matching direct upgrade or individual OTA offer; scenario unchanged.",
+    "reason": "V15.1.2 pending wave substantially expands; direct V14 upgrade observed on US 2024 Model 3 LR RWD HW4. Existing Dec 17–23 scenario retained pending exact model-year evidence or broader rollout; no individual OTA offer verified.",
     "confirmedEligibility": "Matching AI4 Model 3 LR RWD install reported",
     "individualAvailability": "Unknown; no vehicle connection",
-    "lastAssessedAt": "2026-12-15T09:20:02-05:00"
+    "lastAssessedAt": "2026-12-15T21:20:01-05:00"
   },
   "milestones": [
     {
@@ -328,8 +351,8 @@
     },
     {
       "label": "Direct upgrade from V14.3.13",
-      "status": "unconfirmed",
-      "detail": "No verified matching upgrade path yet."
+      "status": "reported",
+      "detail": "Teslascope Dec 15 history records direct 2026.38.5.13 to 2026.44.25.7 on US 2024 Model 3 LR RWD HW4; exact 2025 model year not yet verified."
     },
     {
       "label": "Broad combined-build rollout",
@@ -343,6 +366,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-15T21:20:01-05:00",
+      "kind": "growth",
+      "title": "V15.1.2 wave accelerates; direct V14 upgrade observed",
+      "detail": "TeslaFi waiting count rises from 3 to 234. Teslascope history lists US 2024 Model 3 LR RWD HW4 upgrading directly from 2026.38.5.13 to 2026.44.25.7 on Dec 15. Exact 2025 model year and individual OTA remain unverified.",
+      "release": "successor",
+      "sourceName": "Teslascope",
+      "sourceUrl": "https://teslascope.com/software/history"
+    },
     {
       "at": "2026-12-15T17:20:03-05:00",
       "kind": "signal",
