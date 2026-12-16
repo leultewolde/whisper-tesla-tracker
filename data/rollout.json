@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-16T01:20:01-05:00",
-  "updatedAtLabel": "Dec 16, 2026 · 1:20 AM ET",
+  "updatedAt": "2026-12-16T05:20:02-05:00",
+  "updatedAtLabel": "Dec 16, 2026 · 5:20 AM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi and Teslascope retrieved Dec 16 ET; source daily buckets retained as displayed. Separate tracker samples, not fleet totals. No direct vehicle access.",
+  "evidenceNote": "TeslaFi Dec 16 retrieval: Holiday 2557 installed, 1354 waiting; V15.1.2 137 waiting, 36 Dec 16 and 218 Dec 15 installation events; V15.1.1 3 waiting; V15.0.3 19 waiting. Separate Teslascope detail sample: 140 installs, 44 pending, 46 direct from 2026.38.5.13, 44 Model 3 installs; overview distribution 4.5%. Sources may refresh asynchronously. No fleet-wide totals or individual OTA evidence.",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 2170,
-      "pending": 1751,
+      "installed": 2557,
+      "pending": 1354,
       "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 16 1:20 AM ET retrieval: 2170 installed, 1751 waiting, 1214 Dec 15 installation events."
+      "details": "TeslaFi Dec 16 5:20 AM ET: 2557 installed, 1354 waiting."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 4,
+      "pending": 3,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 1:20 AM ET retrieval: current installed total unavailable, 4 waiting, 7 Dec 15 installation events."
+      "details": "TeslaFi Dec 16 5:20 AM ET: current installed total unavailable, 3 waiting."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 20,
+      "pending": 19,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 16 1:20 AM ET retrieval: current installed total unavailable, 20 waiting, 5 Dec 15 installation events."
+      "details": "TeslaFi Dec 16 5:20 AM ET: current installed total unavailable, 19 waiting."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 171,
+      "pending": 137,
       "phase": "Expanding rollout",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 1:20 AM ET retrieval: current installed total unavailable, 171 waiting, 215 Dec 15 installation events. Separate Teslascope sample: 124 installs, 58 pending, 42 direct from 2026.38.5.13; exact US 2025 Model 3 RWD LR HW4 direct upgrade recorded Dec 15."
+      "details": "TeslaFi Dec 16 5:20 AM ET: current installed total unavailable, 137 waiting. Separate Teslascope sample: 140 installs, 44 pending, 46 direct from Whisper's firmware; exact matching direct upgrade previously recorded Dec 15."
     }
   ],
   "snapshots": [
@@ -340,6 +340,29 @@
       "successor": {
         "installed": null,
         "pending": 171
+      }
+    },
+    {
+      "at": "2026-12-16T05:20:02-05:00",
+      "label": "Dec 16 · 5:20 AM",
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "TeslaFi Dec 16 retrieval: Holiday 2557 installed, 1354 waiting; V15.1.2 137 waiting, 36 Dec 16 and 218 Dec 15 installation events; V15.1.1 3 waiting; V15.0.3 19 waiting. Separate Teslascope detail sample: 140 installs, 44 pending, 46 direct from 2026.38.5.13, 44 Model 3 installs; overview distribution 4.5%. Sources may refresh asynchronously. No fleet-wide totals or individual OTA evidence.",
+      "holiday": {
+        "installed": 2557,
+        "pending": 1354
+      },
+      "combined": {
+        "installed": null,
+        "pending": 3
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 19
+      },
+      "successor": {
+        "installed": null,
+        "pending": 137
       }
     }
   ],
