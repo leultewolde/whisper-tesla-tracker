@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-16T13:20:02-05:00",
-  "updatedAtLabel": "Dec 16, 2026 · 1:20 PM ET",
+  "updatedAt": "2026-12-16T17:20:02-05:00",
+  "updatedAtLabel": "Dec 16, 2026 · 5:20 PM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi Dec 16 retrieval: Holiday 2854 installed (23.2% of sample), 1079 waiting; V15.1.2 79 waiting, 100 Dec 16 and 218 Dec 15 installation events; V15.1.1 3 waiting; V15.0.3 19 waiting. Separate Teslascope detail: 163 installs, 25 pending, 54 direct from 2026.38.5.13, 50 Model 3 installs; active-update overview distribution 5.4% (FSD breakdown separately reports <1%, denominator unclear). Not a Tesla App reports 357 vehicles, 6.5% of its displayed sample; not reconciled with TeslaFi. No new official broad V15 announcement or individual OTA evidence. Sources: https://teslascope.com/software/2026.44.25.7 ; https://teslascope.com/software/ ; https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes",
+  "evidenceNote": "TeslaFi Dec 16 retrieval: Holiday 2971 installed (24.1% of sample), 968 waiting; V15.1.2 186 waiting, 152 Dec 16 and 218 Dec 15 installation events; V15.1.1 2 waiting; V15.0.3 17 waiting. Separate Teslascope detail: 197 installs, 125 pending, 66 direct from 2026.38.5.13, 62 Model 3 installs; overview distribution 5.5%. Pending counts rebounded in both samples, indicating renewed distribution, not fleet-wide availability. No individual OTA evidence. Sources: https://teslascope.com/software/2026.44.25.7 ; https://teslascope.com/software/",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 2854,
-      "pending": 1079,
+      "installed": 2971,
+      "pending": 968,
       "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 16 1:20 PM ET: 2854 installed, 1079 waiting."
+      "details": "TeslaFi Dec 16 5:20 PM ET: 2971 installed, 968 waiting."
     },
     {
       "id": "combined",
@@ -46,10 +46,10 @@
       "build": "2026.44.25.6",
       "fsd": "V15.1.1",
       "installed": null,
-      "pending": 3,
+      "pending": 2,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 1:20 PM ET: current installed total unavailable, 3 waiting."
+      "details": "TeslaFi Dec 16 5:20 PM ET: current installed total unavailable, 2 waiting."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 19,
+      "pending": 17,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 16 1:20 PM ET: current installed total unavailable, 19 waiting."
+      "details": "TeslaFi Dec 16 5:20 PM ET: current installed total unavailable, 17 waiting."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 79,
+      "pending": 186,
       "phase": "Expanding rollout",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 1:20 PM ET: current installed total unavailable, 79 waiting. Separate Teslascope sample: 163 installs, 25 pending, 54 direct from Whisper's firmware; exact matching direct upgrade previously recorded Dec 15."
+      "details": "TeslaFi Dec 16 5:20 PM ET: current installed total unavailable, 186 waiting. Separate Teslascope sample: 197 installs, 125 pending, 66 direct from Whisper's firmware; exact matching direct upgrade previously recorded Dec 15."
     }
   ],
   "snapshots": [
@@ -410,6 +410,29 @@
         "installed": null,
         "pending": 79
       }
+    },
+    {
+      "at": "2026-12-16T17:20:02-05:00",
+      "label": "Dec 16 · 5:20 PM",
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "TeslaFi Dec 16 retrieval: Holiday 2971 installed (24.1% of sample), 968 waiting; V15.1.2 186 waiting, 152 Dec 16 and 218 Dec 15 installation events; V15.1.1 2 waiting; V15.0.3 17 waiting. Separate Teslascope detail: 197 installs, 125 pending, 66 direct from 2026.38.5.13, 62 Model 3 installs; overview distribution 5.5%. Pending counts rebounded in both samples, indicating renewed distribution, not fleet-wide availability. No individual OTA evidence. Sources: https://teslascope.com/software/2026.44.25.7 ; https://teslascope.com/software/",
+      "holiday": {
+        "installed": 2971,
+        "pending": 968
+      },
+      "combined": {
+        "installed": null,
+        "pending": 2
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 17
+      },
+      "successor": {
+        "installed": null,
+        "pending": 186
+      }
     }
   ],
   "outlook": {
@@ -458,6 +481,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-16T17:20:02-05:00",
+      "kind": "rollout",
+      "title": "V15.1.2 distribution wave renews",
+      "detail": "TeslaFi pending rose from 79 to 186; separate Teslascope pending rose from 25 to 125 and completed installs from 163 to 197. Samples only; broad rollout not established.",
+      "release": "successor",
+      "sourceName": "TeslaFi / Teslascope",
+      "sourceUrl": "https://teslascope.com/software/2026.44.25.7"
+    },
     {
       "at": "2026-12-16T01:20:01-05:00",
       "kind": "signal",
