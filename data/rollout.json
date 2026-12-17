@@ -5,10 +5,10 @@
     "subtitle": "Software rollout intelligence",
     "unofficial": true
   },
-  "updatedAt": "2026-12-16T21:20:01-05:00",
-  "updatedAtLabel": "Dec 16, 2026 · 9:20 PM ET",
+  "updatedAt": "2026-12-17T01:20:02-05:00",
+  "updatedAtLabel": "Dec 17, 2026 · 1:20 AM ET",
   "evidenceStatus": "verified",
-  "evidenceNote": "TeslaFi Dec 16 retrieval: Holiday 3050 installed (24.8%), 1085 waiting; V15.1.2 554 waiting, 301 Dec 16 and 218 Dec 15 installation events; V15.0.3 10 waiting; V15.1.1 pending not explicitly reported. Separate Teslascope detail: 311 installs, 236 pending, 106 direct from 2026.38.5.13, 96 Model 3 installs; overview distribution 8.8%. Tracker samples and source refresh times differ. Gmail check found no new Whisper-specific notification beyond Nov 13 baseline. No new official broad V15 confirmation. Sources: https://teslascope.com/software/2026.44.25.7 ; https://teslascope.com/software/ ; https://teslanewswire.com/articles/tesla-fsd-v15-1-2-2026-44-25-7-holiday-update-wide-release-hw3-non-fsd-hw4",
+  "evidenceNote": "TeslaFi Dec 17 retrieval: Holiday 3243 installed (26.3%), 1605 waiting; V15.1.2 494 waiting, 629 Dec 16 and 218 Dec 15 installation events; V15.0.3 8 waiting; V15.1.1 pending unavailable. Teslascope detail: 477 installs, 169 pending, 156 direct from 2026.38.5.13, 135 AI4 Model 3 installs. Samples differ; pending falling while installs rise. Gmail found no new Whisper-specific notification. Tesla official FSD page says V15 rolling out now, not universal availability. Sources: https://teslascope.com/software/2026.44.25.7 ; https://www.tesla.com/fsd",
   "vehicle": {
     "name": "Whisper",
     "model": "Model 3 Highland",
@@ -33,12 +33,12 @@
       "name": "2026 Holiday Update",
       "build": "2026.44.25",
       "fsd": "—",
-      "installed": 3050,
-      "pending": 1085,
+      "installed": 3243,
+      "pending": 1605,
       "phase": "Wide rollout reported",
       "phaseColor": "mint",
       "primary": true,
-      "details": "TeslaFi Dec 16 9:20 PM ET: 3050 installed, 1085 waiting."
+      "details": "TeslaFi Dec 17 1:20 AM ET: 3243 installed, 1605 waiting."
     },
     {
       "id": "combined",
@@ -49,7 +49,7 @@
       "pending": null,
       "phase": "Limited expansion",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 9:20 PM ET: installed total unavailable, pending not explicitly reported."
+      "details": "TeslaFi Dec 17 1:20 AM ET: installed total unavailable, pending unavailable."
     },
     {
       "id": "fsd",
@@ -57,10 +57,10 @@
       "build": "2026.38.6.13",
       "fsd": "V15.0.3",
       "installed": null,
-      "pending": 10,
+      "pending": 8,
       "phase": "Limited",
       "phaseColor": "slate",
-      "details": "TeslaFi Dec 16 9:20 PM ET: installed total unavailable, 10 waiting."
+      "details": "TeslaFi Dec 17 1:20 AM ET: installed total unavailable, 8 waiting."
     },
     {
       "id": "successor",
@@ -68,10 +68,10 @@
       "build": "2026.44.25.7",
       "fsd": "V15.1.2",
       "installed": null,
-      "pending": 554,
+      "pending": 494,
       "phase": "Expanding rollout",
       "phaseColor": "amber",
-      "details": "TeslaFi Dec 16 9:20 PM ET: installed total unavailable, 554 waiting. Teslascope: 311 installs, 236 pending, 106 direct from Whisper's firmware."
+      "details": "TeslaFi: 494 waiting; Teslascope: 477 installs, 169 pending, 156 direct upgrades from Whisper's firmware."
     }
   ],
   "snapshots": [
@@ -456,15 +456,38 @@
         "installed": null,
         "pending": 554
       }
+    },
+    {
+      "at": "2026-12-17T01:20:02-05:00",
+      "label": "Dec 17 · 1:20 AM",
+      "source": "TeslaFi",
+      "sourceUrl": "https://beta.teslafi.com/firmware.php",
+      "notes": "TeslaFi Dec 17 retrieval: Holiday 3243 installed (26.3%), 1605 waiting; V15.1.2 494 waiting, 629 Dec 16 and 218 Dec 15 installation events; V15.0.3 8 waiting; V15.1.1 pending unavailable. Teslascope detail: 477 installs, 169 pending, 156 direct from 2026.38.5.13, 135 AI4 Model 3 installs. Samples differ; pending falling while installs rise. Gmail found no new Whisper-specific notification. Tesla official FSD page says V15 rolling out now, not universal availability. Sources: https://teslascope.com/software/2026.44.25.7 ; https://www.tesla.com/fsd",
+      "holiday": {
+        "installed": 3243,
+        "pending": 1605
+      },
+      "combined": {
+        "installed": null,
+        "pending": null
+      },
+      "fsd": {
+        "installed": null,
+        "pending": 8
+      },
+      "successor": {
+        "installed": null,
+        "pending": 494
+      }
     }
   ],
   "outlook": {
     "window": "December 17–23",
     "confidence": "Low–moderate",
-    "reason": "Exact configuration and direct upgrade previously observed; substantial expansion continues. Retain Dec 17–23 scenario; individual OTA timing remains unknown and broad rollout is not confirmed.",
+    "reason": "Installations continue expanding as pending counts ease. Retain Dec 17–23 scenario; individual OTA timing unknown.",
     "confirmedEligibility": "Exact US 2025 Model 3 LR RWD HW4 direct upgrade observed in Teslascope",
     "individualAvailability": "Unknown; no vehicle connection",
-    "lastAssessedAt": "2026-12-16T21:20:01-05:00"
+    "lastAssessedAt": "2026-12-17T01:20:02-05:00"
   },
   "milestones": [
     {
@@ -504,6 +527,15 @@
     }
   ],
   "events": [
+    {
+      "at": "2026-12-17T01:20:02-05:00",
+      "kind": "rollout",
+      "title": "V15.1.2 installations expand",
+      "detail": "Teslascope installs rose from 311 to 477, including 156 direct upgrades from Whisper’s firmware. No individual OTA notification.",
+      "release": "successor",
+      "sourceName": "Teslascope",
+      "sourceUrl": "https://teslascope.com/software/2026.44.25.7"
+    },
     {
       "at": "2026-12-16T21:20:01-05:00",
       "kind": "rollout",
