@@ -19,7 +19,12 @@
     "firmware": "2026.38.5.13",
     "fsd": "V14.3.13",
     "confirmedAt": "2026-12-13",
-    "availability": "Not confirmed for this individual vehicle"
+    "availability": "2026.44.25.7 available as of Dec 17, 2026, 4:48:06 PM ET (Not a Tesla App notification); installation not confirmed.",
+    "otaAvailability": {
+      "firmware": "2026.44.25.7",
+      "receivedAt": "2026-12-17T16:48:06-05:00",
+      "source": "Not a Tesla App"
+    }
   },
   "target": {
     "firmware": "2026.44.25.6",
@@ -505,11 +510,11 @@
     }
   ],
   "outlook": {
-    "window": "December 17–23",
-    "confidence": "Low–moderate",
-    "reason": "Installations continue expanding as pending counts ease. Retain Dec 17–23 scenario; individual OTA timing unknown.",
+    "window": "Available since December 17",
+    "confidence": "Vehicle-specific notification",
+    "reason": "2026.44.25.7 available as of Dec 17, 2026, 4:48:06 PM ET (Not a Tesla App notification); installation not confirmed.",
     "confirmedEligibility": "Exact US 2025 Model 3 LR RWD HW4 direct upgrade observed in Teslascope",
-    "individualAvailability": "Unknown; no vehicle connection",
+    "individualAvailability": "2026.44.25.7 available as of Dec 17, 2026, 4:48:06 PM ET (Not a Tesla App notification); installation not confirmed.",
     "lastAssessedAt": "2026-12-17T01:20:02-05:00"
   },
   "milestones": [
@@ -545,11 +550,19 @@
     },
     {
       "label": "Update available to Whisper",
-      "status": "unknown",
-      "detail": "No direct Tesla vehicle or account access."
+      "status": "confirmed",
+      "detail": "2026.44.25.7 available as of Dec 17, 2026, 4:48:06 PM ET (Not a Tesla App notification); installation not confirmed."
     }
   ],
   "events": [
+    {
+      "at": "2026-12-17T16:48:06-05:00",
+      "kind": "signal",
+      "title": "Update available to Whisper",
+      "detail": "2026.44.25.7 available as of Dec 17, 2026, 4:48:06 PM ET (Not a Tesla App notification); installation not confirmed.",
+      "release": "successor",
+      "sourceName": "Not a Tesla App"
+    },
     {
       "at": "2026-12-17T01:20:02-05:00",
       "kind": "rollout",
